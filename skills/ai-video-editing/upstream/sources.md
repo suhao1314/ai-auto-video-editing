@@ -2,6 +2,12 @@
 
 本目录保存固定版本的上游说明、选中的实现和许可证。技能入口快照使用 `.upstream.md` 后缀，项目从通用技能入口选用。以下提交链接可回查到原作者对应版本。
 
+## 动效名字库：motion-prompt
+
+2026-12-06 读取 [showheyohtaki/motion-prompt](https://github.com/showheyohtaki/motion-prompt)（MIT © 2026 Shohei Ohtaki；11 组共 264 个动效名字，含中文名单和会动的图库）。本库只链接它，并在[风格、素材、转场动效](../references/style-assets-motion.md#三转场和动效先问再提议按名字说)里引用少量编号和中文名，教使用者按名字挑选，未收录其代码、元数据或图库文件。日后直接使用其元素代码时，按其 README 保留代码首行署名注释。
+
+同轮筛选的同类库（只作补充参考，未收录代码）：[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)（Apache-2.0，已在本页登记）、[alchaincyf/huashu-motion](https://github.com/alchaincyf/huashu-motion)（MIT）、[alchaincyf/huashu-art-motion](https://github.com/alchaincyf/huashu-art-motion)（MIT）、[patch-gg/pixelfx](https://github.com/patch-gg/pixelfx)（MIT）。平台安全区的国内经验值引自 [xixihhhh/hotclip](https://github.com/xixihhhh/hotclip/blob/main/src/shared/safe-zones.ts)（AGPL-3.0），只引用数值，未收录代码。
+
 ## 录屏教程与口播动效
 
 2026-11-25 将两套项目中适用的编辑方法写入[操作镜头的制作与核验](../references/tutorial-evidence.md)。下表记录阅读版本。本次新增的制作和检查工具为本库编写，沿用本机已有的 FFmpeg 和本库原有的区域比对、区间审片能力。

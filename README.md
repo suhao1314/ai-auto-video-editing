@@ -29,6 +29,10 @@ https://github.com/suhao1314/ai-auto-video-editing
 | 粗剪时，保住真正有用的停顿 | 原始口播可以先标出重复和长停顿，供编辑复听。教程里等待文件生成的两秒即使没人说话，也可以标记保留。已有定稿配音时，直接沿用它的停顿和内嵌音效排画面。 |
 | 有定稿人声，想让观众看清每一步 | 找到关键词说出口的时刻，让录屏依次给出点击前、操作中和结果。讲长网页时滚到原文并停住；看最终导出，确认结果留够阅读时间，点击声落在按下的那一刻。[操作镜头与声画核验](skills/ai-video-editing/references/tutorial-evidence.md) |
 | 审片时，把反馈落到一处剪点 | 可以直接说“第 35 秒这行还没读完，多停一会儿”。按该句回看前后镜头，改停留和字幕出点，导出后检查字幕是否越过片尾、音轨是否存在。 |
+| 文案定稿后、开剪前 | 一张确认清单：每句的画面和素材、动效转场、背景、字幕大小样式、配音、音效来源、背景音乐打算、要发的平台，逐项问你确认。动效可以去 [motion-prompt 动效库](https://showheyohtaki.github.io/motion-prompt/)挑，把编号或截图发回。[开剪前确认清单](skills/ai-video-editing/references/pre-edit-checklist.md) |
+| 素材不够时 | 不编假头像、假界面、假 Logo。先告诉你缺什么、建议怎么补；需要 AI 生成的，说清用什么工具、给能直接用的提示词。[真实素材与缺料处理](skills/ai-video-editing/references/real-assets.md) |
+| 配音、音效、配乐 | 先问你能不能自己念；不行再用阿里云百炼等合成方案并先给试听。音效说清来源和授权；背景音乐最后加，加之前说清风格、音量和进出点，核对商用版权。[配音、音效、背景音乐](skills/ai-video-editing/references/voice-sfx-music.md) |
+| 发到抖音、视频号、小红书等 | 字幕和关键信息避开昵称、文案和右侧点赞栏，按平台叠图检查。[平台安全区](skills/ai-video-editing/references/platform-safe-zones.md) |
 
 **看一个镜头怎么剪。** 教程里说“我点一下这里，把报告导出来”，先给完整界面，让观众认出按钮在哪；说到“导出”再推近，保留一次点击声。下一句“文件已经在这儿了”继续用同一段录屏，停在新增文件上，让人看清结果。这两句在随包的八秒样例里都有画面、字幕和声音安排。[查看三句分镜样例](skills/ai-video-editing/assets/plan-example.json)
 
