@@ -24,14 +24,16 @@ https://github.com/suhao1314/ai-auto-video-editing
 | 剪到哪一步 | 你能拿到什么 |
 | --- | --- |
 | “想做一期 Muse，先看看拍什么好” | 一份能挑题的清单：哪个问题值得拍、为什么现在拍、参考哪条作品的哪一段、自己的第一镜拍什么。每条热度依据带平台和日期，看过的镜头与作者标注的章节分别交代。[选题调研、热点与参考视频](skills/ai-video-editing/references/topic-research.md) |
-| 只有选题，要做短视频教程 | 从你发过的作品里找口吻，从同受众的优质片里看什么时候给答案。钩子过后直接展示第一步，例如把光标移到搜索框、输入观众要找的词。[抖音口播写法](skills/ai-video-editing/references/douyin-spoken-scripts.md) |
-| 开剪前，判断素材够不够 | 一张按句排列的分镜表。每句写清原话、要展示的动作、素材及源时码。已有录屏、需要补拍的实物、拟下载的网素材分开列，便于你一次确认。 |
-| 粗剪时，保住真正有用的停顿 | 原始口播可以先标出重复和长停顿，供编辑复听。教程里等待文件生成的两秒即使没人说话，也可以标记保留。已有定稿配音时，直接沿用它的停顿和内嵌音效排画面。 |
+| 只有选题，要做短视频教程 | 口播、封面标题和发布文案调用文案撰写 skill，定稿交给浩哥。抖音口吻从已发布的作品里校准，钩子过后直接展示第一步，例如把光标移到搜索框、输入观众要找的词。[抖音口播写法](skills/ai-video-editing/references/douyin-spoken-scripts.md) |
+| 开剪前，判断素材够不够 | 一张按句排列的分镜表。每句写清原话、要展示的动作、素材及源时码。已有录屏、需要补拍的实物、拟下载的网素材分开列，便于浩哥一次确认。 |
+| 粗剪时，保住真正有用的停顿 | 原始口播可以先标出重复和长停顿，建议剪点交给浩哥定砍还是留。教程里等待文件生成的两秒即使没人说话，也可以标记保留。已有定稿配音时，直接沿用它的停顿和内嵌音效排画面。 |
 | 有定稿人声，想让观众看清每一步 | 找到关键词说出口的时刻，让录屏依次给出点击前、操作中和结果。讲长网页时滚到原文并停住；看最终导出，确认结果留够阅读时间，点击声落在按下的那一刻。[操作镜头与声画核验](skills/ai-video-editing/references/tutorial-evidence.md) |
 | 审片时，把反馈落到一处剪点 | 可以直接说“第 35 秒这行还没读完，多停一会儿”。按该句回看前后镜头，改停留和字幕出点，导出后检查字幕是否越过片尾、音轨是否存在。 |
-| 文案定稿后、开剪前 | 一张确认清单：每句的画面和素材、动效转场、背景、字幕大小样式、配音、音效来源、背景音乐打算、要发的平台，逐项问你确认。动效可以去 [motion-prompt 动效库](https://showheyohtaki.github.io/motion-prompt/)挑，把编号或截图发回。[开剪前确认清单](skills/ai-video-editing/references/pre-edit-checklist.md) |
-| 素材不够时 | 不编假头像、假界面、假 Logo。先告诉你缺什么、建议怎么补；需要 AI 生成的，说清用什么工具、给能直接用的提示词。[真实素材与缺料处理](skills/ai-video-editing/references/real-assets.md) |
-| 配音、音效、配乐 | 先问你能不能自己念；不行再用阿里云百炼等合成方案并先给试听。音效说清来源和授权；背景音乐最后加，加之前说清风格、音量和进出点，核对商用版权。[配音、音效、背景音乐](skills/ai-video-editing/references/voice-sfx-music.md) |
+| 文案定稿后、开剪前 | 一张确认清单：每句的画面和素材、动效转场、背景、字幕大小样式、配音、音效来源、背景音乐打算、要发的平台，逐项交给浩哥确认。动效可以去 [motion-prompt 动效库](https://showheyohtaki.github.io/motion-prompt/)挑，把编号或截图发回。[开剪前确认清单](skills/ai-video-editing/references/pre-edit-checklist.md) · [确认点检查表](skills/ai-video-editing/references/confirmation-gates.md) |
+| 素材不够时 | 浩哥手上没有的，接手的 AI 自己搜。界面、Logo、数据和头像用真的。网上的素材先列下载清单，批准具体条目后再下。气氛空镜可以生图、生视频，生成前先报方案，做出来标「示意」。[真实素材与缺料处理](skills/ai-video-editing/references/real-assets.md) |
+| 配音、音效、配乐 | 先问浩哥能不能自己念；不行再用阿里云百炼等合成方案，先给 2 到 3 个音色试听。音效贴在动作发生的那一刻，并说清来源和授权。背景音乐在画面、人声、音效、字幕都定了之后才加，先发 20 到 30 秒试听。[配音、音效、背景音乐](skills/ai-video-editing/references/voice-sfx-music.md) |
+| 交出去还要能改 | 优先交可以继续修改的剪辑工程。打不开就改交成片底板、字幕文件和素材包。[工程交接](skills/ai-video-editing/references/review-and-learning.md#工程交接) |
+| 看这版能不能定稿 | 手机带声看完、逐句有画面、来源说得清、音效对得上动作、背景音乐授权盖得住要发的平台、画幅和时长与约定一致。不过任一条就不算成片。[成片验收标准](skills/ai-video-editing/references/review-and-learning.md#成片验收标准) |
 | 发到抖音、视频号、小红书等 | 字幕和关键信息避开昵称、文案和右侧点赞栏，按平台叠图检查。[平台安全区](skills/ai-video-editing/references/platform-safe-zones.md) |
 
 **看一个镜头怎么剪。** 教程里说“我点一下这里，把报告导出来”，先给完整界面，让观众认出按钮在哪；说到“导出”再推近，保留一次点击声。下一句“文件已经在这儿了”继续用同一段录屏，停在新增文件上，让人看清结果。这两句在随包的八秒样例里都有画面、字幕和声音安排。[查看三句分镜样例](skills/ai-video-editing/assets/plan-example.json)

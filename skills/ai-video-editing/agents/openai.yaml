@@ -1,4 +1,4 @@
 interface:
   display_name: "通用 AI 视频剪辑"
-  short_description: "按目标和现有素材接手视频，从选题写稿、画面与声音到返修审片，自动选用对应做法"
+  short_description: "按通用步骤剪口播和教程：先调对应 skill，文案经浩哥定稿，再找素材、剪辑、交工程、加音效和配乐"
   default_prompt: "用 $ai-video-editing 看这期要交什么、手头已经有什么，接着做到约定的交付阶段。"
