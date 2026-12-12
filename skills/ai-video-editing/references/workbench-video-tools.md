@@ -68,7 +68,7 @@ $info.media.track | Select-Object '@type',Format,Width,Height,FrameRate_Mode,Fra
 
 | 任务 | 怎样用 |
 | --- | --- |
-| 查公开资料、政策出处和素材作品页 | Firecrawl 可在普通浏览无法高效提取正文时查公开信息，保留原始页面以便核对。要下载入片的图片、视频、音乐或图标，照常列具体作品给用户确认。本轮没有调用收费抓取。[官方用法](https://docs.firecrawl.dev/features/scrape) |
+| 查公开资料、政策出处和素材作品页 | Firecrawl 可在普通浏览无法高效提取正文时查公开信息，保留原始页面以便核对。要下载入片的图片、视频、音乐或图标，照常列具体作品给浩哥确认。本轮没有调用收费抓取。[官方用法](https://docs.firecrawl.dev/features/scrape) |
 | 同规格的活动卡、对比卡要批量换文字或数据 | Satori 可将版式与内容渲染为 SVG，再按实际画幅导出成图。先试一张最长中文、确认字体和换行，再做全组；片头沿用已经定好的栏目字体。[原项目](https://github.com/vercel/satori) |
 | 操作示意缺少统一图标 | Lucide 可补通用线形图标；先查可用本地库，需要联网取图标时仍先确认具体名称。真实产品按钮从当期录屏取。[官方指南](https://lucide.dev/guide/) |
 | 课程口播已经有 Markdown 讲义 | Marp CLI 可把选中的章节导出逐页图片，在讲到对应概念时入画；软件操作仍需展示真实点击与结果。[官方 CLI](https://github.com/marp-team/marp-cli) |

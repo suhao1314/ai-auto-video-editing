@@ -75,3 +75,16 @@
 | heygen-hyperframes/LICENSE | 4259155FB06F127687EE7B0A8A3682D45132DB0F2DA26CBC0B7A2D1E796436B8 |
 
 后续更新要重新确认提交、许可证、文件哈希和改动内容。上游的网络调用、遥测、账户、安装或渲染命令不因文字参考而获得执行授权。
+
+## 2026-12-12 通用流程里用到的做法
+
+这些项目的做法已经写进现有参考，没有另收一份代码。
+
+| 项目 | 用在哪 |
+| --- | --- |
+| [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 按用途找素材、先复用已有的、Logo 用原图、付费生成前先确认额度。见[真实素材](../references/real-assets.md)和[素材入库](../references/packaging-plan.md#素材到手就按用途入库)。版本仍以上文固定提交为准。 |
+| [browser-use/video-use](https://github.com/browser-use/video-use) | 先确认剪点再剪，不在词中间切开，剪点加很短的淡化，交片前自检。见[口播粗剪](../references/general-templates.md#原口播先做一遍候选粗剪)和[成片验收标准](../references/review-and-learning.md#成片验收标准)。 |
+| [openfilm/openfilm](https://github.com/openfilm/openfilm) | 时间线可以再改，也能导出剪映等工程。见[工程交接](../references/review-and-learning.md#工程交接)。本次只取这个交接方式，未收录代码。 |
+| [remotion-dev/skills](https://github.com/remotion-dev/skills) | 字幕、时间轴、渲染分开做。上文「未复制的参考」已登记同一提交。 |
+| [social-media-skills/video-editing-skill](https://github.com/social-media-skills/video-editing-skill) | 口播去掉停顿和口误，有意义的停顿保留。见口播粗剪，固定版本见上文。 |
+| [gitethanwoo/video-editing](https://github.com/gitethanwoo/video-editing) | 找气氛镜头先用来源可靠的，并按句列出要用的画面。见[按这句话要证明什么来找](../references/real-assets.md#按这句话要证明什么来找)。 |
