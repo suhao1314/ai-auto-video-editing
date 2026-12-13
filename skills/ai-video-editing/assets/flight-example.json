@@ -1,0 +1,27 @@
+{
+  "fps": "24",
+  "frames": 240,
+  "bpm": "144",
+  "sample_rate": 48000,
+  "reveal": 120,
+  "shots": [
+    [
+      0,
+      "approach"
+    ],
+    [
+      90,
+      "dive"
+    ],
+    [
+      160,
+      "exit"
+    ]
+  ],
+  "accents": [
+    [
+      120,
+      "color"
+    ]
+  ]
+}
